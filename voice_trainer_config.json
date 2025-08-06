@@ -1,0 +1,22 @@
+{
+  "sample_rate": 44100,
+  "block_size": 1024,
+  "audio_device": null,
+  "input_device": null,
+  "output_device": null,
+  "synthesis_mode": "sine",
+  "default_octave": 3,
+  "octave_range_min": 2,
+  "octave_range_max": 4,
+  "volume_level": 0.5,
+  "drone_enabled": true,
+  "accuracy_threshold_cents": 20,
+  "pitch_detection_tolerance": 0.15,
+  "hold_time_seconds": 3.0,
+  "update_rate_fps": 30,
+  "frequency_range_low": 80,
+  "frequency_range_high": 800,
+  "fft_size": 2048,
+  "window_width": 800,
+  "window_height": 600
+}
